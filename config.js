@@ -21,6 +21,7 @@ window.PBI_TV_CONFIG = {
   //  url:      opcional; si lo pones, se usa tal cual en lugar de reportUrl + pageName
   //            (sirve para mezclar páginas de distintos informes).
   pages: [
+    { pageName: "d86cba7cb554856df499", title: "Resumen",  seconds: 60 },
     { pageName: "2b107dd70d9d3d40b005", title: "Sesiones", seconds: 60 },
     { pageName: "36f02ce5b0a7007748dd", title: "Unbounce", seconds: 60 },
     { pageName: "a7a3c54710ea8e09c060", title: "WhatsApp", seconds: 60 },
