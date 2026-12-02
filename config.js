@@ -52,7 +52,7 @@ window.PBI_TV_CONFIG = {
   // Elementos superpuestos
   showProgressBar: true,
   showPageTitle: true,
-  showClock: true,
+  showClock: false,
   showDate: true,   // fecha junto a la hora: "Jueves 19 de noviembre · 15:23"
 
   // Si es false, una capa transparente cubre el informe: el teclado/mando

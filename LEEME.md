@@ -69,7 +69,7 @@ navegador. Si pide iniciar sesión en bucle, permite las cookies de terceros par
 | 1–9 | Ir a esa página |
 | Espacio / Enter | Pausa / reanudar |
 | R | Recargar la página actual |
-| F (o clic) | Pantalla completa |
+| F | Pantalla completa |
 | H | Mostrar la ayuda |
 
 ## Cómo funciona
