@@ -88,7 +88,7 @@
     return showSetup("El parámetro <code>config</code> solo admite un nombre de archivo .js de esta misma carpeta.");
   }
   const tag = document.createElement("script");
-  tag.src = cfgFile;
+  tag.src = cfgFile + "?v=" + Date.now();   // evita la caché: siempre la configuración más reciente
   tag.onload = start;
   tag.onerror = () => showSetup("No se pudo cargar <code>" + cfgFile + "</code>.");
   document.head.appendChild(tag);
